@@ -1,73 +1,47 @@
+
 import java.util.*;
 
-class Main {
-    private static int area(int[] h) {
-        int n = h.length;
-        int[] nse = new int[n];
-        int[] pse = new int[n];
+public class Main {
+    static int largest(int[] h) {
         Stack<Integer> st = new Stack<>();
+        int ans = 0;
+        int n = h.length;
 
-        for (int i = n - 1; i >= 0; i--) {
-            while (!st.isEmpty() && h[st.peek()] >= h[i]) {
-                st.pop();
+        for(int i = 0; i <= n; i++) {
+            int cur = (i == n) ? 0 : h[i];
+
+            while(!st.isEmpty() && h[st.peek()] > cur) {
+                int ht = h[st.pop()];
+                int w = st.isEmpty() ? i : i - st.peek() - 1;
+                ans = Math.max(ans, ht * w);
             }
 
-            nse[i] = st.isEmpty() ? n : st.peek();
             st.push(i);
         }
 
-        st.clear();
-
-        for (int i = 0; i < n; i++) {
-            while (!st.isEmpty() && h[st.peek()] >= h[i]) {
-                st.pop();
-            }
-
-            pse[i] = st.isEmpty() ? -1 : st.peek();
-            st.push(i);
-        }
-
-        int maxArea = 0;
-
-        for (int i = 0; i < n; i++) {
-            int width = nse[i] - pse[i] - 1;
-            int currArea = h[i] * width;
-            maxArea = Math.max(maxArea, currArea);
-        }
-
-        return maxArea;
+        return ans;
     }
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        int m = sc.nextInt();
         int n = sc.nextInt();
+        int m = sc.nextInt();
 
-        int[][] arr = new int[m][n];
+        int[] h = new int[m];
+        int ans = 0;
 
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                arr[i][j] = sc.nextInt();
-            }
-        }
+        for(int i = 0; i < n; i++) {
+            for(int j = 0; j < m; j++) {
+                int x = sc.nextInt();
 
-        int[] h = new int[n];
-        int max = 0;
-
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                if (arr[i][j] == 1) {
-                    h[j]++;
-                } else {
-                    h[j] = 0;
-                }
+                if(x == 1) h[j]++;
+                else h[j] = 0;
             }
 
-            max = Math.max(max, area(h));
+            ans = Math.max(ans, largest(h));
         }
 
-        System.out.println(max);
-        sc.close();
+        System.out.println(ans);
     }
 }
