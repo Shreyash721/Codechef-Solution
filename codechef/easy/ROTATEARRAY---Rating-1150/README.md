@@ -79,7 +79,7 @@ rotate 3 steps to the right: [9,1,2,7,8]
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T12:02:23.079Z  
+**Submitted:** 2026-11-30T13:32:05.996Z  
 
 ```java
 private static void reverse(int[] nums,int l,int r){
