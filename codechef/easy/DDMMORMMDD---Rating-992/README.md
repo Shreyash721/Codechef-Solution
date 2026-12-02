@@ -59,7 +59,7 @@ Fun fact: `29/02/2024` (read as `DD/MM/YYYY`) is a leap year day.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:42:45.016Z  
+**Submitted:** 2026-12-02T15:42:52.502Z  
 
 ```java
 import java.util.*;
