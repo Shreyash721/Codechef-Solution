@@ -67,7 +67,7 @@ Therefore, we can clearly see that the maximum amount of money that can be won b
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T09:11:21.914Z  
+**Submitted:** 2026-12-02T09:11:47.266Z  
 
 ```java
 import java.util.*;
