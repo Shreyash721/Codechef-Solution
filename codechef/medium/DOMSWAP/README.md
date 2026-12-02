@@ -71,7 +71,7 @@ In total, $6 + 2 + 3 = 11$ pairs change.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:47:03.747Z  
+**Submitted:** 2026-12-02T14:47:48.633Z  
 
 ```java
 import java.util.*;
