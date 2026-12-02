@@ -74,7 +74,7 @@ Alice
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:10:08.565Z  
+**Submitted:** 2026-12-02T15:14:04.883Z  
 
 ```py
 import math
@@ -99,6 +99,12 @@ for _ in range(t):
                 
         if iss:
             cnt+=1
+            for j in range(n):
+                if i==j:
+                    continue
+                l=math.lcm(l,a[j])
+                if l>k:
+                    break;
             if l<=k:
                 pos=True
                 
