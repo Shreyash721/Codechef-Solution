@@ -67,7 +67,7 @@ Since all elements of the final array are $2$, the maximum value of the array is
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T09:08:24.335Z  
+**Submitted:** 2026-12-02T09:09:14.392Z  
 
 ```java
 class Solution {
