@@ -14,8 +14,9 @@ for _ in range(t):
         for j in range(n):
             if i==j:
                 continue
-            if math.gcd(a[i],a[j]!=1:
+            if math.gcd(a[i],a[j])!=1:
                 iss=False
+                break
                 
         if iss:
             cnt+=1
