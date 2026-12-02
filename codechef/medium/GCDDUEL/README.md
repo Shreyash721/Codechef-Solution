@@ -74,7 +74,7 @@ Alice
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:56:19.241Z  
+**Submitted:** 2026-12-02T14:57:38.765Z  
 
 ```py
 import math
@@ -93,8 +93,9 @@ for _ in range(t):
         for j in range(n):
             if i==j:
                 continue
-            if math.gcd(a[i],a[j]!=1:
+            if math.gcd(a[i],a[j])!=1:
                 iss=False
+                break
                 
         if iss:
             cnt+=1
