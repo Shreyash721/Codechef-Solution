@@ -86,7 +86,7 @@ YES
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T05:10:42.192Z  
+**Submitted:** 2026-12-04T05:10:45.254Z  
 
 ```java
 public static boolean isAnagram(String s, String t) {
