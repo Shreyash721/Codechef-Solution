@@ -60,7 +60,7 @@ The second word contains the letters d, o and g that aren't known by Jeff.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T17:48:57.037Z  
+**Submitted:** 2026-12-06T17:56:56.832Z  
 
 ```java
 import java.util.*;
