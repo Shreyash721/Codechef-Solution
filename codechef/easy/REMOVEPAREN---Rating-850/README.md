@@ -78,7 +78,7 @@ After removing the outermost from each -> `"" + "" = ""`
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T14:34:50.166Z  
+**Submitted:** 2026-12-07T14:34:54.051Z  
 
 ```java
 public static String removeOuterParentheses(String s) {
