@@ -56,7 +56,7 @@ The string contains both  **010**  and  **101**  as substrings.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T15:00:26.740Z  
+**Submitted:** 2026-12-07T15:00:37.739Z  
 
 ```java
 import java.util.*;
