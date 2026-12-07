@@ -62,13 +62,12 @@ aa
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T16:35:43.756Z  
+**Submitted:** 2026-12-07T16:36:12.651Z  
 
 ```java
 static int repeatedStringMatch(String a, String b) {
     int cnt=1;
     String c=a;
-    boolean val=true;
     while(!c.contains(b)){
         cnt++;
         c=c+a;
