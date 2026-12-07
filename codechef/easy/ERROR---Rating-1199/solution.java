@@ -18,6 +18,10 @@ class Codechef
 		            break;
 		        }
 		    }
+		    int n=s.length()-1;
+		    if(flag==0){
+		        if((s.charAt(n-2)=='0' && s.charAt(n-1)=='1' && s.charAt(n)=='0') || (s.charAt(n-2)=='1' && s.charAt(n-1)=='0' && s.charAt(n)=='1')) flag=1;
+		    }
 		    
 		    if(flag==1) System.out.println("Good");
 		    else System.out.println("Bad");
