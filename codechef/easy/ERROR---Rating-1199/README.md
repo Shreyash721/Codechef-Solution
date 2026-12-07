@@ -56,7 +56,7 @@ The string contains both  **010**  and  **101**  as substrings.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T15:00:37.739Z  
+**Submitted:** 2026-12-07T15:04:35.469Z  
 
 ```java
 import java.util.*;
@@ -72,12 +72,16 @@ class Codechef
 		while(t-->0){
 		    String s=sc.next();
 		    int flag=0;
-		    if(s.length()<3){System.out.println("Bad");break;}
+		    if(s.length()<3){System.out.println("Bad");continue;}
 		    for(int i=2;i<s.length();i+=3){
 		        if((s.charAt(i-2)=='0' && s.charAt(i-1)=='1' && s.charAt(i)=='0') || (s.charAt(i-2)=='1' && s.charAt(i-1)=='0' && s.charAt(i)=='1')){
 		            flag=1;
 		            break;
 		        }
+		    }
+		    int n=s.length()-1;
+		    if(flag==0){
+		        if((s.charAt(n-2)=='0' && s.charAt(n-1)=='1' && s.charAt(n)=='0') || (s.charAt(n-2)=='1' && s.charAt(n-1)=='0' && s.charAt(n)=='1')) flag=1;
 		    }
 		    
 		    if(flag==1) System.out.println("Good");
