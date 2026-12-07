@@ -1,15 +1,10 @@
 static int repeatedStringMatch(String a, String b) {
-    int c=1;
+    int cnt=1;
+    String c=a;
     boolean val=true;
-    while(val){
-        if(a.contains(b)){
-            val=false;
-        }
-        else{
-            a=a+a;
-            c++;
-        }
+    while(!c.contains(b)){
+        cnt++;
+        c=c+a;
     }
-    
-    return c;
+    return cnt;
 }
