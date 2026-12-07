@@ -62,7 +62,7 @@ aa
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T16:30:32.772Z  
+**Submitted:** 2026-12-07T16:30:57.767Z  
 
 ```java
 static int repeatedStringMatch(String a, String b) {
