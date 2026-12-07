@@ -101,7 +101,7 @@ Thus for tie breaker the palindrome with the smaller starting index will be prin
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T16:49:19.550Z  
+**Submitted:** 2026-12-07T16:49:24.005Z  
 
 ```java
 public static String findLongestPalindrome(String s){
