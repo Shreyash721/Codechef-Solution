@@ -11,8 +11,8 @@ class Codechef
 		while(t-->0){
 		    String s=sc.next();
 		    int flag=0;
-		    if(s.length()<3){System.out.println("Bad");continue;}
-		    for(int i=2;i<s.length();i++){
+		    if(s.length()<3){System.out.println("Bad");break;}
+		    for(int i=2;i<s.length();i+=3){
 		        if((s.charAt(i-2)=='0' && s.charAt(i-1)=='1' && s.charAt(i)=='0') || (s.charAt(i-2)=='1' && s.charAt(i-1)=='0' && s.charAt(i)=='1')){
 		            flag=1;
 		            break;
