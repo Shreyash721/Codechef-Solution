@@ -78,13 +78,12 @@ After removing the outermost from each -> `"" + "" = ""`
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T14:34:54.051Z  
+**Submitted:** 2026-12-07T14:36:07.088Z  
 
 ```java
 public static String removeOuterParentheses(String s) {
     StringBuilder ans = new StringBuilder();
     int count = 0;
-
     for(int i=0;i<s.length();i++){
         if(s.charAt(i)=='('){
             if(count>0) ans.append('(');
