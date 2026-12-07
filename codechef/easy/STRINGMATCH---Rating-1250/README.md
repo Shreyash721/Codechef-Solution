@@ -62,17 +62,23 @@ aa
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T16:36:12.651Z  
+**Submitted:** 2026-12-07T16:31:32.767Z  
 
 ```java
 static int repeatedStringMatch(String a, String b) {
-    int cnt=1;
-    String c=a;
-    while(!c.contains(b)){
-        cnt++;
-        c=c+a;
+    int c=1;
+    boolean val=true;
+    while(val){
+        if(a.contains(b)){
+            val=false;
+        }
+        else{
+            a=a+a;
+            c++;
+        }
     }
-    return cnt;
+    
+    return c;
 }
 ```
 
