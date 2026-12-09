@@ -20,9 +20,9 @@ class Codechef
 	      for(int i=0;i<n;i++){
 	          int c=a[i];
 	          for(int j=0;j<n;j++){
-	              c+=Math.min(a[j],2*a[i]);
+	              if(i!=j) c+=Math.min(a[j],2*a[i]);
 	          }
-	          ans+=Math.min(ans,c);
+	          ans=Math.min(ans,c);
 	      }
 	      System.out.println(ans);
 	  }
