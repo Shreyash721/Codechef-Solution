@@ -68,7 +68,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:05:55.958Z  
+**Submitted:** 2026-12-09T14:07:09.356Z  
 
 ```java
 class Solution {
@@ -78,7 +78,7 @@ class Solution {
         for(int i=0;i<=max;i++){
             if(nums[i]!=i) return i;
         }
-        return 0;
+        return max;
     }
 }
 
