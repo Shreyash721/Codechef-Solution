@@ -5,7 +5,7 @@ class Solution {
         for(int i=0;i<=max;i++){
             if(nums[i]!=i) return i;
         }
-        return nums.length;
+        return max;
     }
 }
 
