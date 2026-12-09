@@ -65,7 +65,7 @@ The maximum number of destroyed houses is $6$.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T13:54:05.780Z  
+**Submitted:** 2026-12-09T13:55:41.188Z  
 
 ```java
 import java.util.*;
