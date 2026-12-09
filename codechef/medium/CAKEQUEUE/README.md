@@ -61,12 +61,12 @@ So the customers leave in the order $2, 4, 1, 3$.
 
 ## Solution
 
-**Language:** C++  
+**Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:45:22.227Z  
+**Submitted:** 2026-12-09T14:45:33.903Z  
 
-```cpp
+```java
 import java.util.*;
 import java.lang.*;
 import java.io.*;
@@ -92,9 +92,9 @@ class Codechef
 		    });
 		    
 		    for(int i=0;i<n;i++){
-		        System.out.println(a[i][1]+" ");
+		        System.out.print(a[i][1]+" ");
 		    }
-		    sSystem.out.println();
+		    System.out.println();
 		}
 
 	}
