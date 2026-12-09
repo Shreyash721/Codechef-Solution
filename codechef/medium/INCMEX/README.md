@@ -58,7 +58,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:24:50.844Z  
+**Submitted:** 2026-12-09T15:25:22.841Z  
 
 ```java
 import java.util.*;
@@ -69,8 +69,8 @@ class Codechef
 {
 	public static void main (String[] args) throws java.lang.Exception
 	{
-		// your code goes here
-
+		Scanner sc=new Scanner(System.in);
+		
 	}
 }
 
