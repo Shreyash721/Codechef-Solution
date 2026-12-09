@@ -58,7 +58,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:28:26.205Z  
+**Submitted:** 2026-12-09T15:27:18.840Z  
 
 ```java
 import java.util.*;
@@ -76,11 +76,8 @@ class Codechef
 		    int[] arr=new int[n];
 		    for(int i=0;i<n;i++){
 		        arr[i]=sc.nextInt();
+		        
 		    }
-		    int sum=0;
-		    for(int x:arr) sum+=x;
-		    
-		    System.out.println(sum);
 		}
 	}
 }
