@@ -61,12 +61,12 @@ So the customers leave in the order $2, 4, 1, 3$.
 
 ## Solution
 
-**Language:** Java  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:45:04.105Z  
+**Submitted:** 2026-12-09T14:45:22.227Z  
 
-```java
+```cpp
 import java.util.*;
 import java.lang.*;
 import java.io.*;
