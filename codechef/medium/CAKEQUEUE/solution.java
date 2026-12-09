@@ -23,9 +23,9 @@ class Codechef
 		    });
 		    
 		    for(int i=0;i<n;i++){
-		        System.out.println(a[i][1]+" ");
+		        System.out.print(a[i][1]+" ");
 		    }
-		    sSystem.out.println();
+		    System.out.println();
 		}
 
 	}
