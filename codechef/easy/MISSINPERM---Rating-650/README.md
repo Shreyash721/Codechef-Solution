@@ -68,7 +68,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:06:53.720Z  
+**Submitted:** 2026-12-09T14:07:21.261Z  
 
 ```java
 class Solution {
