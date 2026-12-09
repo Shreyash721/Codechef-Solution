@@ -53,12 +53,12 @@ Output
 
 ## Solution
 
-**Language:** C++  
+**Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:39:21.374Z  
+**Submitted:** 2026-12-09T14:40:44.592Z  
 
-```cpp
+```java
 import java.util.*;
 import java.lang.*;
 import java.io.*;
@@ -81,9 +81,9 @@ class Codechef
 	      for(int i=0;i<n;i++){
 	          int c=a[i];
 	          for(int j=0;j<n;j++){
-	              c+=Math.min(a[j],2*a[i]);
+	              if(i!=j) c+=Math.min(a[j],2*a[i]);
 	          }
-	          ans+=Math.min(ans,c);
+	          ans=Math.min(ans,c);
 	      }
 	      System.out.println(ans);
 	  }
